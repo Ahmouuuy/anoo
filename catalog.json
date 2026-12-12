@@ -1,31 +1,42 @@
 {
-  "schema": 1,
-  "generated": "2026-12-12",
-  "apps": [
-    {
-      "id": "anoo-launcher",
-      "name": "أنو",
-      "summary": "لانشر عربي بطرفية",
-      "package": "com.anoo.launcher",
-      "source": "hosted",
-      "license": "own",
-      "note": "",
-      "versionCode": 6,
-      "versionName": "0.6.0-phase6",
-      "sizeBytes": 95688,
-      "sha256": "62f132765b99920e7b08d43595db22e1eb238001ac458fd851c468bce6f0d44e",
-      "apk": "https://drive.usercontent.google.com/download?id=1gTukmxpVnvKSc20KhguMTD24dyaYwqNj&export=download&confirm=t"
-    },
-    {
-      "id": "termux",
-      "name": "ترمينكس",
-      "summary": "طرفية لينكس",
-      "package": "com.termux",
-      "source": "official",
-      "license": "open-source",
-      "note": "",
-      "officialUrl": "https://f-droid.org/packages/com.termux/",
-      "sourceUrl": "https://github.com/termux/termux-app"
-    }
-  ]
+ "schema": 1,
+ "generated": "2026-12-12",
+ "apps": [
+  {
+   "id": "anoo-launcher",
+   "name": "أنو",
+   "summary": "لانشر عربي بطرفية",
+   "package": "com.anoo.launcher",
+   "source": "hosted",
+   "license": "own",
+   "note": "",
+   "versionCode": 7,
+   "versionName": "0.7.0-phase7",
+   "sizeBytes": 99855,
+   "sha256": "69f1e1d14ec11c52c983b9c8b3b4b0cb30fc6be93ae1dd063f44828a1fc65562",
+   "apk": "https://drive.usercontent.google.com/download?id=1xtIhpfrXdCRDYdOOeUYo8NDcyLxlKnC5&export=download&confirm=t"
+  },
+  {
+   "id": "termux",
+   "name": "ترمينكس (Termux)",
+   "summary": "طرفية لينكس كاملة على أندرويد، فيها pkg وapt وبايثون وجيت",
+   "package": "com.termux",
+   "source": "official",
+   "officialUrl": "https://f-droid.org/packages/com.termux/",
+   "license": "open-source",
+   "sourceUrl": "https://github.com/termux/termux-app",
+   "note": "بيتنزّل من المصدر الرسمي، مش من عندنا"
+  },
+  {
+   "id": "fdroid",
+   "name": "F-Droid",
+   "summary": "متجر التطبيقات الحرة مفتوح المصدر",
+   "package": "org.fdroid.fdroid",
+   "source": "official",
+   "officialUrl": "https://f-droid.org/",
+   "license": "open-source",
+   "sourceUrl": "https://gitlab.com/fdroid/fdroidclient",
+   "note": "بيتنزّل من المصدر الرسمي، مش من عندنا"
+  }
+ ]
 }
