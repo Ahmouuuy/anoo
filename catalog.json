@@ -10,11 +10,11 @@
       "source": "hosted",
       "license": "own",
       "note": "",
-      "versionCode": 4,
-      "versionName": "0.4.0-phase4",
+      "versionCode": 5,
+      "versionName": "0.5.0-phase5",
       "sizeBytes": 95688,
-      "sha256": "2851a672d9f32c9b532d6bf2d8129805cf522500454c22b906b8621ce406de51",
-      "apk": "https://drive.usercontent.google.com/download?id=1hvKnoAbsY9_594I0wPQi2USP4Rx4F4t3&export=download&confirm=t"
+      "sha256": "7d4c2e655f16f79a18a065ed54982dcbceaf428ffbee4de489bbc6140d0e6fc2",
+      "apk": "https://drive.usercontent.google.com/download?id=1SAyJ1KwDbmEYc3BsMyWLqodTThIetkpX&export=download&confirm=t"
     },
     {
       "id": "termux",
