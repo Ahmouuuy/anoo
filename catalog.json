@@ -17,6 +17,34 @@
    "apk": "https://drive.usercontent.google.com/download?id=1xtIhpfrXdCRDYdOOeUYo8NDcyLxlKnC5&export=download&confirm=t"
   },
   {
+   "id": "noor-quran",
+   "name": "المكتبة الإسلامية نور القرآن",
+   "summary": "مكتبة إسلامية كاملة: القرآن والتفسير ومواقيت الصلاة",
+   "package": "com.ahmed.quranapp",
+   "source": "hosted",
+   "license": "own",
+   "note": "",
+   "versionCode": 21,
+   "versionName": "2.0",
+   "sizeBytes": 2435618,
+   "sha256": "87e8a3fac83931be6aab1129252aad3ab522119d02c54aa8395f2c2a86e2f017",
+   "apk": "https://drive.usercontent.google.com/download?id=1i71TcKWEzKfbnmO3DY-8r6ALIFGjs2G0&export=download&confirm=t"
+  },
+  {
+   "id": "share-flash",
+   "name": "شير فلاش",
+   "summary": "انقل الملفات بين التليفونات من غير إنترنت",
+   "package": "com.ahmouuuy.shareflash",
+   "source": "hosted",
+   "license": "own",
+   "note": "",
+   "versionCode": 2,
+   "versionName": "1.1",
+   "sizeBytes": 8417404,
+   "sha256": "08109fb85a0eec0270757c5c3c7394b752b5c5f9a1b147f5020f795b21feb650",
+   "apk": "https://drive.usercontent.google.com/download?id=1mRkoXq20YaclJ7IumEb7CCF9a9v5_kIY&export=download&confirm=t"
+  },
+  {
    "id": "termux",
    "name": "ترمينكس (Termux)",
    "summary": "طرفية لينكس كاملة على أندرويد، فيها pkg وapt وبايثون وجيت",
