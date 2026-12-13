@@ -1,5 +1,142 @@
 {
  "schema": 1,
+ "generated": "2026-12-13",
+ "apps": [
+  {
+   "id": "anoo-launcher",
+   "name": "أنو",
+   "summary": "لانشر عربي بطرفية: شاشة رئيسية فيها الساعة والتاريخ، وبحث، وقائمة تطبيقاتك كلها",
+   "package": "com.anoo.launcher",
+   "source": "hosted",
+   "license": "own",
+   "note": "",
+   "versionCode": 7,
+   "versionName": "0.7.0",
+   "sizeBytes": 99855,
+   "sha256": "69f1e1d14ec11c52c983b9c8b3b4b0cb30fc6be93ae1dd063f44828a1fc65562",
+   "apk": "https://drive.usercontent.google.com/download?id=1xtIhpfrXdCRDYdOOeUYo8NDcyLxlKnC5&export=download&confirm=t"
+  },
+  {
+   "id": "noor-quran",
+   "name": "المكتبة الإسلامية نور القرآن",
+   "summary": "مكتبة إسلامية كاملة: القرآن والتفسير ومواقيت الصلاة",
+   "package": "com.ahmed.quranapp",
+   "source": "hosted",
+   "license": "own",
+   "note": "",
+   "versionCode": 21,
+   "versionName": "2.0",
+   "sizeBytes": 2435618,
+   "sha256": "87e8a3fac83931be6aab1129252aad3ab522119d02c54aa8395f2c2a86e2f017",
+   "apk": "https://drive.usercontent.google.com/download?id=1i71TcKWEzKfbnmO3DY-8r6ALIFGjs2G0&export=download&confirm=t"
+  },
+  {
+   "id": "share-flash",
+   "name": "شير فلاش",
+   "summary": "انقل الملفات بين التليفونات من غير إنترنت",
+   "package": "com.ahmouuuy.shareflash",
+   "source": "hosted",
+   "license": "own",
+   "note": "",
+   "versionCode": 2,
+   "versionName": "1.1",
+   "sizeBytes": 8417404,
+   "sha256": "08109fb85a0eec0270757c5c3c7394b752b5c5f9a1b147f5020f795b21feb650",
+   "apk": "https://drive.usercontent.google.com/download?id=1mRkoXq20YaclJ7IumEb7CCF9a9v5_kIY&export=download&confirm=t"
+  },
+  {
+   "id": "tuktuk",
+   "name": "توك توك الإسكندرية",
+   "summary": "لعبة سواقة في شوارع إسكندرية: مشاوير، وأجرة، وجراج بيطوّر العربية. كل الكلام بالعربي",
+   "package": "com.anoo.tuktuk",
+   "source": "hosted",
+   "license": "own",
+   "note": "نسخة ٠٫٢٫٠ — اللعبة لسه بتتطوّر",
+   "versionCode": 2,
+   "versionName": "0.2.0",
+   "sizeBytes": 263481,
+   "sha256": "0a9c1391c81cef61dfcc5a0907fba7d3d26acfc17825e96ec480edee4526147a",
+   "apk": "https://drive.usercontent.google.com/download?id=1YzLxZS87g7hv2YIi5kwKE6Uzqx3hnc3X&export=download&confirm=t"
+  },
+  {
+   "id": "anoo-smart-chat",
+   "name": "أنو سمارت شات",
+   "summary": "شات ذكي بالعربي: بتحط مفتاح Gemini أو OpenAI بتاعك، والمحادثات بتتحفظ على التليفون",
+   "package": "com.ahmouuuy.anoosmartchat",
+   "source": "hosted",
+   "license": "own",
+   "note": "",
+   "versionCode": 2,
+   "versionName": "1.0.2",
+   "sizeBytes": 373968,
+   "sha256": "2dbc107fed9c72b33692f9cf9121dbdbb0cdbc5a68b6de595b41e5d1e1617045",
+   "apk": "https://drive.usercontent.google.com/download?id=1sxpzNmLytQgbI7BD1-gzCLEjsirpbAqk&export=download&confirm=t"
+  },
+  {
+   "id": "realme-dex",
+   "name": "Realme DeX",
+   "summary": "سطح مكتب جوّه التطبيق: شريط مهام وقائمة ابدأ ونوافذ، ومتصفح وملاحظات وحاسبة",
+   "package": "dex.ahmed.app",
+   "source": "hosted",
+   "license": "own",
+   "note": "",
+   "versionCode": 1101,
+   "versionName": "1.1.1",
+   "sizeBytes": 31652,
+   "sha256": "adeb24a6f996e9f8a82f8f8da97a0fb9b836f5a376e84245067cea8825ac7fbd",
+   "apk": "https://drive.usercontent.google.com/download?id=1Q4YqtZG2VdLQR-wrRfGoA3sDzlA9KYOv&export=download&confirm=t"
+  },
+  {
+   "id": "anoo-store",
+   "name": "متجر أنو",
+   "summary": "المتجر نفسه: تطبيقاتنا وتطبيقات مختارة في قائمة واحدة، وتثبيت من جوه المتجر، وإضافة تطبيق بكلمة سر",
+   "package": "com.anoo.store",
+   "source": "hosted",
+   "license": "own",
+   "note": "ده المتجر اللي في إيدك — لو نزّلته تاني بيتحدّث نفسه",
+   "versionCode": 2,
+   "versionName": "1.1.0",
+   "sizeBytes": 83606,
+   "sha256": "edd78be848018c5d953279810683651a3bcc046dfeb03f6131a79db63e4427ef",
+   "apk": "https://github.com/Ahmouuuy/anoo/releases/download/store-1.1.0/anoo-store-1.1.0.apk"
+  },
+  {
+   "id": "shamela",
+   "name": "المكتبة الشاملة",
+   "summary": "المكتبة الإسلامية الكبيرة: آلاف الكتب وطرق البحث فيها",
+   "package": "com.arabdt.shamla",
+   "source": "official",
+   "officialUrl": "https://play.google.com/store/apps/details?id=com.arabdt.shamla",
+   "license": "free",
+   "sourceUrl": "https://shamela.ws/",
+   "note": "بيتنزّل من المصدر الرسمي (جوجل بلي)، مش من عندنا"
+  },
+  {
+   "id": "termux",
+   "name": "ترمينكس (Termux)",
+   "summary": "طرفية لينكس كاملة على أندرويد، فيها pkg وapt وبايثون وجيت",
+   "package": "com.termux",
+   "source": "official",
+   "officialUrl": "https://f-droid.org/packages/com.termux/",
+   "license": "open-source",
+   "sourceUrl": "https://github.com/termux/termux-app",
+   "note": "بيتنزّل من المصدر الرسمي، مش من عندنا"
+  },
+  {
+   "id": "fdroid",
+   "name": "F-Droid",
+   "summary": "متجر التطبيقات الحرة مفتوح المصدر",
+   "package": "org.fdroid.fdroid",
+   "source": "official",
+   "officialUrl": "https://f-droid.org/",
+   "license": "open-source",
+   "sourceUrl": "https://gitlab.com/fdroid/fdroidclient",
+   "note": "بيتنزّل من المصدر الرسمي، مش من عندنا"
+  }
+ ]
+}
+{
+ "schema": 1,
  "generated": "2026-12-12",
  "apps": [
   {
