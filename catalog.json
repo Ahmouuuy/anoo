@@ -89,27 +89,16 @@
   {
    "id": "anoo-store",
    "name": "متجر أنو",
-   "summary": "المتجر نفسه: تطبيقاتنا وتطبيقات مختارة في قائمة واحدة، وتثبيت من جوه المتجر، وإضافة تطبيق بكلمة سر",
+   "summary": "المتجر نفسه: تطبيقاتنا وتطبيقات مختارة، ودخول بحساب جوجل، وزر بيفتح التطبيق لو متثبت",
    "package": "com.anoo.store",
    "source": "hosted",
    "license": "own",
    "note": "ده المتجر اللي في إيدك — لو نزّلته تاني بيتحدّث نفسه",
-   "versionCode": 2,
-   "versionName": "1.1.0",
-   "sizeBytes": 83606,
-   "sha256": "edd78be848018c5d953279810683651a3bcc046dfeb03f6131a79db63e4427ef",
-   "apk": "https://github.com/Ahmouuuy/anoo/releases/download/store-1.1.0/anoo-store-1.1.0.apk"
-  },
-  {
-   "id": "shamela",
-   "name": "المكتبة الشاملة",
-   "summary": "المكتبة الإسلامية الكبيرة: آلاف الكتب وطرق البحث فيها",
-   "package": "com.arabdt.shamla",
-   "source": "official",
-   "officialUrl": "https://play.google.com/store/apps/details?id=com.arabdt.shamla",
-   "license": "free",
-   "sourceUrl": "https://shamela.ws/",
-   "note": "بيتنزّل من المصدر الرسمي (جوجل بلي)، مش من عندنا"
+   "versionCode": 3,
+   "versionName": "1.2.0",
+   "sizeBytes": 100066,
+   "sha256": "08f1912453796a9388561cd895bdde683a33cec7401de1535c7e9b09fd52bd23",
+   "apk": "https://github.com/Ahmouuuy/anoo/releases/download/store-1.2.0/anoo-store-1.2.0.apk"
   },
   {
    "id": "termux",
@@ -133,5 +122,11 @@
    "sourceUrl": "https://gitlab.com/fdroid/fdroidclient",
    "note": "بيتنزّل من المصدر الرسمي، مش من عندنا"
   }
+ ],
+ "google_client_id": "",
+ "developers": [
+  "ah0992472@gmail.com",
+  "ahmed01003754308@gmail.com",
+  "01202046101ahmed11@gmail.com"
  ]
 }
