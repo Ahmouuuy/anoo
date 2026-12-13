@@ -1,0 +1,68 @@
+name: تقديم تطبيق لمتجر أنو
+description: عندك تطبيق وعايزه يبقى في متجر أنو؟ املا البيانات اللي تحت وإحنا نراجعه ونرد عليك.
+title: "تقديم تطبيق: "
+labels: ["تقديم تطبيق"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        شكرًا إنك عايز تضيف تطبيقك في متجر أنو.
+
+        - التطبيق لازم يكون بتاعك، أو مفتوح المصدر وبيسمح بالتوزيع.
+        - بنراجع الملف بنفسنا قبل ما ينزل في المتجر، وبنحسب بصمة الملف (SHA-256) ونحطها مع التطبيق.
+        - مش بنقبل تطبيق فيه محتوى مخالف، أو بياخد بيانات الناس من غير ما يقول.
+  - type: input
+    id: app-name
+    attributes:
+      label: اسم التطبيق
+      placeholder: "مثلًا: آلة حاسبة"
+    validations:
+      required: true
+  - type: input
+    id: package-name
+    attributes:
+      label: اسم الحزمة (package name)
+      description: بتلاقيه في إعدادات التطبيق أو في صفحة «عن التطبيق»، وشكله زي com.example.app
+      placeholder: com.example.app
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: وصف قصير بالعربي
+      description: "سطر أو سطرين: التطبيق بيعمل إيه، ولمين."
+      placeholder: "تطبيق بيعمل كذا وكذا، ومفيد لـ..."
+    validations:
+      required: true
+  - type: input
+    id: apk-link
+    attributes:
+      label: لينك التطبيق
+      description: لينك مباشر لملف APK، أو لينك صفحة التطبيق الرسمية.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: الإصدار
+      description: مثلًا 1.0 أو 2.3
+      placeholder: "1.0"
+  - type: dropdown
+    id: ownership
+    attributes:
+      label: التطبيق ده بتاعك؟
+      options:
+        - أيوه، أنا اللي عملته
+        - لأ، هو مفتوح المصدر وبيسمح بالتوزيع
+    validations:
+      required: true
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: إقرار
+      options:
+        - label: الملف سليم ومفيهوش فيروسات، ومفيهوش محتوى مخالف.
+          required: true
+        - label: موافق إن المتجر ينشر اسم التطبيق ووصفه وحجمه وبصمة الملف.
+          required: true
