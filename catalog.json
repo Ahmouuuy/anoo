@@ -45,6 +45,20 @@
    "apk": "https://drive.usercontent.google.com/download?id=1mRkoXq20YaclJ7IumEb7CCF9a9v5_kIY&export=download&confirm=t"
   },
   {
+   "id": "tuktuk",
+   "name": "توك توك الإسكندرية",
+   "summary": "لعبة سواقة في شوارع إسكندرية: مشاوير، وأجرة، وجراج بيطوّر العربية. كل الكلام بالعربي",
+   "package": "com.anoo.tuktuk",
+   "source": "hosted",
+   "license": "own",
+   "note": "نسخة ٠٫٢٫٠ — اللعبة لسه بتتطوّر",
+   "versionCode": 2,
+   "versionName": "0.2.0",
+   "sizeBytes": 263481,
+   "sha256": "0a9c1391c81cef61dfcc5a0907fba7d3d26acfc17825e96ec480edee4526147a",
+   "apk": "https://drive.usercontent.google.com/download?id=1YzLxZS87g7hv2YIi5kwKE6Uzqx3hnc3X&export=download&confirm=t"
+  },
+  {
    "id": "anoo-smart-chat",
    "name": "أنو سمارت شات",
    "summary": "شات ذكي بالعربي: بتحط مفتاح Gemini أو OpenAI بتاعك، والمحادثات بتتحفظ على التليفون",
