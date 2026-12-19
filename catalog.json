@@ -23,7 +23,7 @@
    "package": "com.ahmed.quranapp",
    "source": "hosted",
    "license": "own",
-   "note": "",
+   "note": "لو عندك نسخة 2.0 القديمة متثبتة، امسحها الأول قبل التحديث، لأن مفتاح التوقيع اتغير في 2.0.1",
    "versionCode": 22,
    "versionName": "2.0.1",
    "sizeBytes": 2435440,
@@ -98,7 +98,7 @@
    "versionName": "1.2.0",
    "sizeBytes": 100066,
    "sha256": "08f1912453796a9388561cd895bdde683a33cec7401de1535c7e9b09fd52bd23",
-   "apk": "https://github.com/Ahmouuuy/anoo/releases/download/store-1.2.0/anoo-store-1.2.0.apk"
+   "apk": "https://github.com/Ahmouuuy/anoo/releases/download/store-1.2.0/25-anoo-store-1.2.0.apk"
   },
   {
    "id": "termux",
