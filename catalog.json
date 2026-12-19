@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-13",
+ "generated": "2026-12-19",
  "apps": [
   {
    "id": "anoo-launcher",
@@ -24,11 +24,11 @@
    "source": "hosted",
    "license": "own",
    "note": "",
-   "versionCode": 21,
-   "versionName": "2.0",
-   "sizeBytes": 2435618,
-   "sha256": "87e8a3fac83931be6aab1129252aad3ab522119d02c54aa8395f2c2a86e2f017",
-   "apk": "https://drive.usercontent.google.com/download?id=1i71TcKWEzKfbnmO3DY-8r6ALIFGjs2G0&export=download&confirm=t"
+   "versionCode": 22,
+   "versionName": "2.0.1",
+   "sizeBytes": 2435440,
+   "sha256": "be85448337ff62ae48ed6a347d2811ba60fa99b6c13383b4636b565d2b8db2ff",
+   "apk": "https://ahmouuuy.github.io/kingoftechnology/noor-quran.apk"
   },
   {
    "id": "share-flash",
