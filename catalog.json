@@ -9,12 +9,12 @@
    "package": "com.kingtech.baseera",
    "source": "hosted",
    "license": "own",
-   "note": "ماسح الصفحات",
-   "versionCode": 16,
-   "versionName": "0.16",
+   "note": "مُترجم اللافتات",
+   "versionCode": 17,
+   "versionName": "0.17",
    "sizeBytes": 7108934,
-   "sha256": "bf543692c7b884498d206db018cb70bda5f2bfda79b00a60d4c00bfe16381ca2",
-   "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.16.apk"
+   "sha256": "ceb1e797aec337f35ca42d53e75fcbda9f3bf43e27fb1a33908f0c02defe9191",
+   "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.17.apk"
   },
   {
    "id": "anoo-launcher",
