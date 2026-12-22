@@ -9,12 +9,12 @@
    "package": "com.kingtech.baseera",
    "source": "hosted",
    "license": "own",
-   "note": "خصوصية الشيشة",
-   "versionCode": 18,
-   "versionName": "0.18",
+   "note": "خصوصية الإشعارات",
+   "versionCode": 19,
+   "versionName": "0.19",
    "sizeBytes": 7113030,
-   "sha256": "1e59232123666b8fb731e119fbd2f651dc9c2741f891d76a1230355a3f67df90",
-   "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.18.apk"
+   "sha256": "0bc73990ce7753e1e12394d1d2ca46bbd69065bcdaaadafb8c5462342309dd99",
+   "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.19.apk"
   },
   {
    "id": "anoo-launcher",
