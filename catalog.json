@@ -9,12 +9,12 @@
    "package": "com.kingtech.baseera",
    "source": "hosted",
    "license": "own",
-   "note": "قارئ اللحظة",
-   "versionCode": 13,
-   "versionName": "0.13",
-   "sizeBytes": 7104838,
-   "sha256": "cef84c97126a88b87d20843515f8df206173c64d29d25ed7d51b643cb5f3993b",
-   "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.13.apk"
+   "note": "زرار الصوت للصوت",
+   "versionCode": 14,
+   "versionName": "0.14",
+   "sizeBytes": 7108934,
+   "sha256": "85487f50eb3f33fd75839f34465819870aed26f4b4053c3c0631d81c5ecc778e",
+   "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.14.apk"
   },
   {
    "id": "anoo-launcher",
