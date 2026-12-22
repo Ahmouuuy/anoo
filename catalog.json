@@ -9,12 +9,12 @@
    "package": "com.kingtech.baseera",
    "source": "hosted",
    "license": "own",
-   "note": "زرار الصوت للصوت",
-   "versionCode": 14,
-   "versionName": "0.14",
+   "note": "قراية الشيشة",
+   "versionCode": 15,
+   "versionName": "0.15",
    "sizeBytes": 7108934,
-   "sha256": "85487f50eb3f33fd75839f34465819870aed26f4b4053c3c0631d81c5ecc778e",
-   "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.14.apk"
+   "sha256": "d08b5351a9a3cf84927adf92b8f5a820e75789184bbde2ade428d7713343f4b0",
+   "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.15.apk"
   },
   {
    "id": "anoo-launcher",
