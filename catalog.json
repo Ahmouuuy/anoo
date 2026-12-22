@@ -9,12 +9,12 @@
    "package": "com.kingtech.baseera",
    "source": "hosted",
    "license": "own",
-   "note": "لو بصيرة متثبتة عندك الزرار بيبقى «حدّث» وبينزّل آخر نسخة من جوه المتجر، ولو مش متثبتة بيبقى «ثبّت»",
-   "versionCode": 9,
-   "versionName": "0.9",
-   "sizeBytes": 292034,
-   "sha256": "e22aa1f8b05711e40e40cf46a696c0a9393ac81f4e1a880c3878a9c119b10ecf",
-   "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.9.apk"
+   "note": "جديد في ٠٫١٠: قراءة الإشعارات وشريط الإشعارات. الزرار بيقول «حدّث» لو بصيرة متثبتة عندك، و«ثبّت» لو مش متثبتة",
+   "versionCode": 10,
+   "versionName": "0.10",
+   "sizeBytes": 296130,
+   "sha256": "e464ce5e9eb5d2d1cc37ef560d0a514ea90eaeb09d5ae05b15af1f184c1df7d7",
+   "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.10.apk"
   },
   {
    "id": "anoo-launcher",
