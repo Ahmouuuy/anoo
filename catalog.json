@@ -9,12 +9,12 @@
    "package": "com.kingtech.baseera",
    "source": "hosted",
    "license": "own",
-   "note": "بصيرة 0.22: إيماءات الشيشو + دوّر على كلمة",
-   "versionCode": 22,
-   "versionName": "0.22",
-   "sizeBytes": 7125318,
-   "sha256": "6bb52d96cbc3e9a46dc0c5ea3e0f770ebb4007d438d70bde97703fb299da8d5d",
-   "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.22.apk"
+   "note": "بصيرة 0.23: محرك صوت عربي جوّه التطبيق + تلات أصوات تنزّلها وتختار منها",
+   "versionCode": 23,
+   "versionName": "0.23",
+   "sizeBytes": 26164010,
+   "sha256": "216311df086e8850048d26d976e5fe0077d3e1e4519509ed4c33ff78d4d8a55b",
+   "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/baseera-0.23/Baseera-0.23.apk"
   },
   {
    "id": "anoo-launcher",
