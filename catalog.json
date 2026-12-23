@@ -9,12 +9,12 @@
    "package": "com.kingtech.baseera",
    "source": "hosted",
    "license": "own",
-   "note": "بصيرة 0.20: صوت وانت بتكتب",
-   "versionCode": 20,
-   "versionName": "0.20",
-   "sizeBytes": 7113030,
-   "sha256": "fab83ca8b271dd722175a410a1b8aa6f5a150c5fc1dadd94ea8391818e6d35d3",
-   "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.20.apk"
+   "note": "بصيرة ٠.٢١: تنقّل بين الروابط والأزرار وخانات الكتابة، و«فين أنا»، وستارة الشاشة، واهتزاز خفيف",
+   "versionCode": 21,
+   "versionName": "0.21",
+   "sizeBytes": 7117126,
+   "sha256": "2352132c0e94a90efad9b1dd4a1478268564aecf626e736c844a1256b61588cf",
+   "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.21.apk"
   },
   {
    "id": "anoo-launcher",
