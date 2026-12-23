@@ -9,12 +9,12 @@
    "package": "com.kingtech.baseera",
    "source": "hosted",
    "license": "own",
-   "note": "بصيرة ٠.٢١: تنقّل بين الروابط والأزرار وخانات الكتابة، و«فين أنا»، وستارة الشاشة، واهتزاز خفيف",
-   "versionCode": 21,
-   "versionName": "0.21",
-   "sizeBytes": 7117126,
-   "sha256": "2352132c0e94a90efad9b1dd4a1478268564aecf626e736c844a1256b61588cf",
-   "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.21.apk"
+   "note": "بصيرة 0.22: إيماءات الشيشو + دوّر على كلمة",
+   "versionCode": 22,
+   "versionName": "0.22",
+   "sizeBytes": 7125318,
+   "sha256": "6bb52d96cbc3e9a46dc0c5ea3e0f770ebb4007d438d70bde97703fb299da8d5d",
+   "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.22.apk"
   },
   {
    "id": "anoo-launcher",
