@@ -9,12 +9,12 @@
    "package": "com.kingtech.baseera",
    "source": "hosted",
    "license": "own",
-   "note": "بصيرة 0.23: محرك صوت عربي جوّه التطبيق + تلات أصوات تنزّلها وتختار منها",
-   "versionCode": 23,
-   "versionName": "0.23",
+   "note": "بصيرة 1.0: محرك صوت جوّه التطبيق، ظاهر في إعدادات الأندرويد، وتلات أصوات تنزّلها وتختار منها",
+   "versionCode": 110,
+   "versionName": "1.0",
    "sizeBytes": 26164010,
-   "sha256": "216311df086e8850048d26d976e5fe0077d3e1e4519509ed4c33ff78d4d8a55b",
-   "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/baseera-0.23/Baseera-0.23.apk"
+   "sha256": "7276e2bdb04e7e9a14111426ae1fe7fc4fac56936420b5729aecd88b654de72a",
+   "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/baseera-1.0.110/Baseera-1.0.apk"
   },
   {
    "id": "anoo-launcher",
