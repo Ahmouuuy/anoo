@@ -10,11 +10,11 @@
    "source": "hosted",
    "license": "own",
    "note": "بصيرة 1.0: محرك صوت جوّه التطبيق، ظاهر في إعدادات الأندرويد، وتلات أصوات تنزّلها وتختار منها",
-   "versionCode": 110,
+   "versionCode": 111,
    "versionName": "1.0",
    "sizeBytes": 26164010,
-   "sha256": "7276e2bdb04e7e9a14111426ae1fe7fc4fac56936420b5729aecd88b654de72a",
-   "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/baseera-1.0.110/Baseera-1.0.apk"
+   "sha256": "aba4944bd095be0ff81c5e4a3dbca6e97d7fdd8cba140538dca288979a19d437",
+   "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/baseera-1.0.111/Baseera-1.0.apk"
   },
   {
    "id": "anoo-launcher",
