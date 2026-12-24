@@ -80,11 +80,11 @@
    "source": "hosted",
    "license": "own",
    "note": "1.0: أول إصدار عام — من غير أي مفتاح، بشكل إعدادات جديد وتلات موديلات أنو سمارت شات",
-   "versionCode": 36,
-   "versionName": "1.0.2",
+   "versionCode": 37,
+   "versionName": "1.0.3",
    "sizeBytes": 7101199,
-   "sha256": "2ef272ee7e6a31674ddde53bcfd26f8c402dc064d8da79691f2a2ef04d083a2a",
-   "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-1.0.2/AnooSmartChat-1.0.2.apk"
+   "sha256": "cf8e5363f37c18cf82c7df14392be019b0d011600616f03fff0321620b79b822",
+   "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-1.0.3/AnooSmartChat-1.0.3.apk"
   },
   {
    "id": "realme-dex",
