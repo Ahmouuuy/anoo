@@ -79,12 +79,12 @@
    "package": "com.nexus.agent",
    "source": "hosted",
    "license": "own",
-   "note": "بيستبدل النسخة القديمة من أنو سمارت شات. عربي وإنجليزي، وشاتات متعددة، وجدولة مهام. لو عندك النسخة القديمة (com.ahmouuuy.anoosmartchat) امسحها الأول — الباكدج اتغير.",
-   "versionCode": 8,
-   "versionName": "0.7.0",
+   "note": "بيستبدل النسخة القديمة من أنو سمارت شات. عربي وإنجليزي، شاتات متعددة، جدولة، ومكالمة صوتية مباشرة. لو عندك النسخة القديمة (com.ahmouuuy.anoosmartchat) امسحها الأول — الباكدج اتغير.",
+   "versionCode": 9,
+   "versionName": "0.8.0",
    "sizeBytes": 6920695,
-   "sha256": "8371b50e2dbaf50ea9662a64b5aba0027df43c9b81966b537158216506b5a9a7",
-   "apk": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.7.0.apk"
+   "sha256": "b22df18c0f3e56a9d27d098202c61fe4b3e5fe73a4a138f5bccdc0210281b055",
+   "apk": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.8.0.apk"
   },
   {
    "id": "realme-dex",
