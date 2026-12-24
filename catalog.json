@@ -79,12 +79,12 @@
       "package": "com.nexus.agent",
       "source": "hosted",
       "license": "own",
-      "note": "بيستبدل النسخة القديمة. حط مفتاح أي مزود (Gemini/Claude/OpenAI/OpenRouter/Groq) ويشتغل على طول.",
-      "versionCode": 13,
-      "versionName": "0.10.1",
-      "sizeBytes": 6953459,
-      "sha256": "3e278623be6ea6e0080eff1ff8960a3917b56c50940dd47c3aa66dea4f4d7dbf",
-      "apk": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.10.1.apk"
+      "note": "إصلاح سبب التوقف عند «ابدأ»: تمرير متداخل في شاشة الحساب كان يرمي استثناء وقت الرسم. ويعرض التطبيق الآن نص أي خطأ بدل ما يقفل بصمت.",
+      "versionCode": 17,
+      "versionName": "0.12.2",
+      "sizeBytes": 6986251,
+      "sha256": "caa05923cb3d350c8a3a5b604417a8f45a8cc801479b3f1607bb5ee4de976fb7",
+      "apk": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.12.2.apk"
     },
     {
       "id": "realme-dex",
