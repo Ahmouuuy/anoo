@@ -79,12 +79,12 @@
       "package": "com.nexus.agent",
       "source": "hosted",
       "license": "own",
-      "note": "0.18.0: شغال من غير مفتاح خالص — حساب واحد وتدخل على طول، وشيلنا خيار المفتاح والمزوّد، وهيدر جديد وقائمة ضغط مطول على الشات",
-      "versionCode": 32,
-      "versionName": "0.18.0",
+      "note": "0.18.1: إصلاح الرد من السيرفر وتحسين أسماء الموديلات",
+      "versionCode": 33,
+      "versionName": "0.18.1",
       "sizeBytes": 7084819,
-      "sha256": "74a1608a8a9d0cd077d969e6f211c6624a7736e602c76b82e5cc8c284ec8d2d0",
-      "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-0.18.0/AnooSmartChat-0.18.0.apk"
+      "sha256": "6a90756714e12ef4e76dca4f53820b3020c0bdfe6cc322c0989a9b6d12442412",
+      "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-0.18.1/AnooSmartChat-0.18.1.apk"
     },
     {
       "id": "realme-dex",
