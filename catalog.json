@@ -75,16 +75,16 @@
   {
    "id": "anoo-smart-chat",
    "name": "أنو سمارت شات",
-   "summary": "وكيل ذكاء اصطناعي شخصي على تليفونك بمفتاح Gemini بتاعك: محادثة، أدوات وموصّلات، ملفات، تطبيقات، موسيقى، صور، وتحديث تلقائي",
+   "summary": "وكيل ذكاء اصطناعي شخصي على تليفونك بمفتاح Gemini بتاعك: محادثة، أدوات وموصّلات، ملفات، تطبيقات، موسيقى، صور، جدولة، وتحديث تلقائي",
    "package": "com.nexus.agent",
    "source": "hosted",
    "license": "own",
-   "note": "بيستبدل النسخة القديمة من أنو سمارت شات. الإصدار 0.6.0 — عربي وإنجليزي",
-   "versionCode": 6,
-   "versionName": "0.6.0",
-   "sizeBytes": 6606299,
-   "sha256": "1402d899a5b759f1d6052f460d1d5423dca587536116de22091f66cfb265b7c7",
-   "apk": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.6.0.apk"
+   "note": "بيستبدل النسخة القديمة من أنو سمارت شات. عربي وإنجليزي، وشاتات متعددة، وجدولة مهام. لو عندك النسخة القديمة (com.ahmouuuy.anoosmartchat) امسحها الأول — الباكدج اتغير.",
+   "versionCode": 8,
+   "versionName": "0.7.0",
+   "sizeBytes": 6920695,
+   "sha256": "8371b50e2dbaf50ea9662a64b5aba0027df43c9b81966b537158216506b5a9a7",
+   "apk": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.7.0.apk"
   },
   {
    "id": "realme-dex",
