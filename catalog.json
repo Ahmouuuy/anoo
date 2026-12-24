@@ -79,12 +79,12 @@
       "package": "com.nexus.agent",
       "source": "hosted",
       "license": "own",
-      "note": "إصلاح سبب التوقف عند «ابدأ»: تمرير متداخل في شاشة الحساب كان يرمي استثناء وقت الرسم. ويعرض التطبيق الآن نص أي خطأ بدل ما يقفل بصمت.",
-      "versionCode": 17,
-      "versionName": "0.12.2",
-      "sizeBytes": 6986251,
-      "sha256": "caa05923cb3d350c8a3a5b604417a8f45a8cc801479b3f1607bb5ee4de976fb7",
-      "apk": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.12.2.apk"
+      "note": "صفحة إعدادات موحّدة (صورة الحساب و«أنا»، الاسم والسن، اللغة، المفتاح، الموديل، الأذونات، سجل الأخطاء)، وأيقونة ترس في الأعلى وتحت خانة الكلام. والتطبيق بقى يفتح على شاشته العادية من غير شاشة أخطاء.",
+      "versionCode": 20,
+      "versionName": "0.13.1",
+      "sizeBytes": 7002631,
+      "sha256": "f530e9c3dca4d94de6c22516fbcc1d52a738492b1dd7713683256d342d22beb4",
+      "apk": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.13.1.apk"
     },
     {
       "id": "realme-dex",
