@@ -14,7 +14,7 @@
       "versionName": "1.0.1",
       "sizeBytes": 26164010,
       "sha256": "3eb6e142e8ef1e2d2fa6bd08d84946eeabb2a3c857c2451e9dea01659635dcca",
-      "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-1.0.1.apk"
+      "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/baseera-1.0.112/Baseera-1.0.1.apk"
     },
     {
       "id": "anoo-launcher",
@@ -42,7 +42,7 @@
       "versionName": "2.0.1",
       "sizeBytes": 2435440,
       "sha256": "be85448337ff62ae48ed6a347d2811ba60fa99b6c13383b4636b565d2b8db2ff",
-      "apk": "https://ahmouuuy.github.io/kingoftechnology/noor-quran.apk"
+      "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/noor-quran-2.0.1/noor-quran.apk"
     },
     {
       "id": "share-flash",
@@ -56,7 +56,7 @@
       "versionName": "1.1",
       "sizeBytes": 8417404,
       "sha256": "08109fb85a0eec0270757c5c3c7394b752b5c5f9a1b147f5020f795b21feb650",
-      "apk": "https://drive.usercontent.google.com/download?id=1mRkoXq20YaclJ7IumEb7CCF9a9v5_kIY&export=download&confirm=t"
+      "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/share-flash-1.1/share-flash.apk"
     },
     {
       "id": "tuktuk",
@@ -84,7 +84,7 @@
       "versionName": "0.16.0",
       "sizeBytes": 7068435,
       "sha256": "85cf21351da1783d44c2f8c4341569f3ebeb1dd9d41bd9a3cae2f30969ba7582",
-      "apk": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.16.0.apk"
+      "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-0.16.0/AnooSmartChat-0.16.0.apk"
     },
     {
       "id": "realme-dex",
