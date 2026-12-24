@@ -75,16 +75,16 @@
     {
       "id": "anoo-smart-chat",
       "name": "أنو سمارت شات",
-      "summary": "وكيل ذكاء اصطناعي شخصي على تليفونك: حط مفتاح أي مزود (Gemini أو Claude أو OpenAI) وهو يتعرف عليه ويشتغل — محادثة، أدوات، ملفات، تطبيقات، موسيقى، صور، جدولة، ومكالمة صوتية",
+      "summary": "وكيل ذكاء اصطناعي شخصي على تليفونك، بيشتغل من غير أي مفتاح: محادثة، أدوات، ملفات، تطبيقات، موسيقى، صور، جدولة، ومكالمة صوتية",
       "package": "com.nexus.agent",
       "source": "hosted",
       "license": "own",
-      "note": "الواجهة الجديدة زي جيمناي، مشغل موسيقى ومعرض صور، إرفاق أي حاجة من الجهاز، ومشاركة الشاشة في المكالمة",
-      "versionCode": 24,
-      "versionName": "0.16.0",
-      "sizeBytes": 7068435,
-      "sha256": "85cf21351da1783d44c2f8c4341569f3ebeb1dd9d41bd9a3cae2f30969ba7582",
-      "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-0.16.0/AnooSmartChat-0.16.0.apk"
+      "note": "0.18.0: شغال من غير مفتاح خالص — حساب واحد وتدخل على طول، وشيلنا خيار المفتاح والمزوّد، وهيدر جديد وقائمة ضغط مطول على الشات",
+      "versionCode": 32,
+      "versionName": "0.18.0",
+      "sizeBytes": 7084819,
+      "sha256": "74a1608a8a9d0cd077d969e6f211c6624a7736e602c76b82e5cc8c284ec8d2d0",
+      "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-0.18.0/AnooSmartChat-0.18.0.apk"
     },
     {
       "id": "realme-dex",
