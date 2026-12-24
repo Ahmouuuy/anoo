@@ -79,12 +79,12 @@
       "package": "com.nexus.agent",
       "source": "hosted",
       "license": "own",
-      "note": "المكالمة الصوتية المباشرة بقت شغالة، وشاشة مكالمة جديدة بموجة وتشخيص",
-      "versionCode": 21,
-      "versionName": "0.14.0",
-      "sizeBytes": 7019019,
-      "sha256": "956f707ec9a6bfca49152d4583739a226d9b3d54b79d08a19a9b8333d39044da",
-      "apk": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.14.0.apk"
+      "note": "الواجهة الجديدة زي جيمناي، مشغل موسيقى ومعرض صور، إرفاق أي حاجة من الجهاز، ومشاركة الشاشة في المكالمة",
+      "versionCode": 24,
+      "versionName": "0.16.0",
+      "sizeBytes": 7068435,
+      "sha256": "85cf21351da1783d44c2f8c4341569f3ebeb1dd9d41bd9a3cae2f30969ba7582",
+      "apk": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.16.0.apk"
     },
     {
       "id": "realme-dex",
