@@ -9,12 +9,12 @@
    "package": "com.kingtech.baseera",
    "source": "hosted",
    "license": "own",
-   "note": "بصيرة 1.0.2: قايمة إجراءات العنصر، وروابط وأرقام الشاشة في قايمة، وقاموس كلمات",
-   "versionCode": 113,
-   "versionName": "1.0.2",
+   "note": "بصيرة 1.0.3: تأخير التفعيل",
+   "versionCode": 114,
+   "versionName": "1.0.3",
    "sizeBytes": 26172202,
-   "sha256": "97715b6a59c15865f73a6f4207e480a0ab04978edee65cc5ac6416b71c144dd9",
-   "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-1.0.2.apk"
+   "sha256": "ed779d9601de4a48db12327b073ffcf0440f14aaf13e175750caa6c6b7bae262",
+   "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-1.0.3.apk"
   },
   {
    "id": "anoo-launcher",
